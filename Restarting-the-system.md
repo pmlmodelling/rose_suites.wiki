@@ -38,6 +38,7 @@ The general steps for restarting a suite called `suite-name` is:
 **download**
 Even though this suite runs every 12 hours and would back fill data it must be run from midnight of the first day you are running the WRF/FVCOM suite (or integer 12 hour period before) otherwise it will fail to trigger the other model runs.
 
+
 **regrid**
 Make sure start date is the same as or later than the fvcom start run otherwise it may be waiting forever for an fvcom run that won't ever happen
 
@@ -51,6 +52,4 @@ Since there are some redundant suites in modop/Rose_suites this is the list of s
 * fvcom_tamar
 * fvcom_rosa
 * tamar_regrid
-* tamar_plotting
-* tamar_plotting_2
-* rosa_plotting
+
