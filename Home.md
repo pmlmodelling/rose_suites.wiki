@@ -6,7 +6,7 @@ The operational model
 
 The operational suite requires Rose and its dependencies to be installed on the host machine and any remotes servers used.
 
-Instructions for phorcys and Ceto are [Installing Rose](Installing Rose).
+Instructions for phorcys and Ceto are [Installing Rose].
 
 Notes on running the suites are [[rose_suite_run_instructions | here]]
 
