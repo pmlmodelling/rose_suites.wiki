@@ -12,26 +12,31 @@ Notes on running the suites are [[rose_suite_run_instructions | here]]
 
 More detailed descriptions of the individual suites:
 
-[download](download_operational_suite)
+[[Download suite]]
 Run 6 hourly to download the latest forcing data from GFS (for forcing WRF) and from CMEMS (for forcing FVCOM open boundaries)
 
-[WRF](WRF_operational_suite)
+[[WRF suite]]
 To run the WRF atmospheric model
 
-[[FVCOM operational suite]]
+[[FVCOM suite]]
 To run FVCOM. A different suite instance is used for each domain (Tamar and Rosa)
 
-[PYLAG](PYLAG_operational_suite)
+[[PyLAG suite]]
 Runs pylag on the latest forecast data if a file of particle start locations are uploaded.
 
-[Regrid](Regrid_suite)
+[[Regrid suite]]
 Regrids output from the FVCOM grid to CMEMS style regular grid
 
-[Housekeeping](Housekeeping_suite)
+[[Housekeeping suite]]
 Runs jobs to delete and archive output with the hope of stopping the operational output becoming overwhelming
 
+[[Regrid suite]]
+Regrids output from the FVCOM grid to CMEMS style regular grid
 
-I'm compiling a [list of possible dependencies/frailties](operational_model_dependencies)  that we may want to add fallbacks for
+[[MyCOAST website]]
+Produces the plots to update the operational model website (https://plymouthmarineforecasts.org/)
 
-And there is a brief guide to [restarting the system](system_restart) when it inevitably falls over
+I'm compiling a [[Operational model dependencies]]  that we may want to add fallbacks for
+
+And there is a brief guide to [[Restarting the system]] when it inevitably falls over
 
