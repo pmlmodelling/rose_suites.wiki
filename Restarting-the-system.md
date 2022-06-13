@@ -21,8 +21,7 @@ If the whole set of suites has failed the order the suites have to be restarted 
 * wrf
 * fvcom (e.g.fvcom_rosa, fvcom_tamar)
 * regrid (e.g. tamar_regrid)
-* plotting
-* housekeeping
+* plotting / mycoast website / housekeeping
 
 This is also the dependency order so if something higher up the stack has failed those below should be stopped and restarted once the prior suites are up and running (pretty sure there will be a way round this if I dig through the settings more).
 
