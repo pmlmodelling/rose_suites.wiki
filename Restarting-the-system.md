@@ -34,10 +34,9 @@ The general steps for restarting a suite called `suite-name` is:
 * Change the `INITIAL_START_DATE` in `rose-suite.conf`, to the relevant start date, usually the day after it last ran successfully. The time with the date must be midnight (i.e. 00:00:00) for all suites otherwise the inter suite triggers won't work.
 * Restart the suite using `rose suite-run`
 
-## Individual suite notes:
+## Individual suite notes and common problems:
 **download**
 Even though this suite runs every 12 hours and would back fill data it must be run from midnight of the first day you are running the WRF/FVCOM suite (or integer 12 hour period before) otherwise it will fail to trigger the other model runs.
-
 
 **regrid**
 Make sure start date is the same as or later than the fvcom start run otherwise it may be waiting forever for an fvcom run that won't ever happen
