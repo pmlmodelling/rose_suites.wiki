@@ -1,3 +1,5 @@
+Rose is the scheduling software from the Met office (https://www.metoffice.gov.uk/research/approach/modelling-systems/rose) to run the various models and dependencies. It is essentially a wrapper around the cylc suite engine (https://cylc.github.io/cylc-doc/stable/html/introduction.html) which does all the actual scheduling.
+
 Add path on ceto for rose and cylc
 PATH=$PATH:~/Software/local/bin/:~/Code/rose-master/bin
 
