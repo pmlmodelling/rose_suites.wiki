@@ -24,7 +24,7 @@ To run FVCOM. A different suite instance is used for each domain.
 [PYLAG](PYLAG_operational_suite)
 Runs pylag on the latest forecast data if a file of particle start locations are uploaded.
 
-[Regrid](Regrid suite)
+[Regrid](Regrid_suite)
 Regrids output from the FVCOM grid to CMEMS style regular grid
 
 [Housekeeping](Housekeeping suite)
