@@ -27,7 +27,7 @@ Runs pylag on the latest forecast data if a file of particle start locations are
 [Regrid](Regrid_suite)
 Regrids output from the FVCOM grid to CMEMS style regular grid
 
-[Housekeeping](Housekeeping suite)
+[Housekeeping](Housekeeping_suite)
 Runs jobs to delete and archive output with the hope of stopping the operational output becoming overwhelming
 
 
