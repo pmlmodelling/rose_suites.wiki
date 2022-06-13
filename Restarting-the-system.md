@@ -25,8 +25,6 @@ If the whole set of suites has failed the order the suites have to be restarted 
 
 This is also the dependency order so if something higher up the stack has failed those below should either be stopped and restarted once the prior suites are up and running, or if they are hanging on the trigger dependency then just this task can be reset (by going into the gui with gcylc suite-name, then right clicking on the task and using 'Reset state' to set it to either waiting or succeeded.
 
-There is also a separate housekeeping suite though this should be independent of all the other suites.
-
 The general steps for restarting a suite called `suite-name` is:
 * Login to phorcys as modop and navigate to the suite directory (in ./Rose_suites/)
 * Check the gui for which task has failed using `gcylc suite-name`
@@ -38,7 +36,7 @@ The general steps for restarting a suite called `suite-name` is:
 
 ## Individual suite notes:
 **download**
-Even though this suite runs every 6 hours and would back fill data it must be run from midnight of the first day you are running the WRF/FVCOM suite (or integer 6 hour period before) otherwise it will fail to trigger the other model runs.
+Even though this suite runs every 12 hours and would back fill data it must be run from midnight of the first day you are running the WRF/FVCOM suite (or integer 12 hour period before) otherwise it will fail to trigger the other model runs.
 
 **regrid**
 Make sure start date is the same as or later than the fvcom start run otherwise it may be waiting forever for an fvcom run that won't ever happen
