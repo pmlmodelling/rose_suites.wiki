@@ -52,4 +52,15 @@ Since there are some redundant suites in modop/Rose_suites this is the list of s
 * fvcom_tamar
 * fvcom_rosa
 * tamar_regrid
+* mycoast_plot (different directory structure to the above)
+* pylag_viirs
+* pylag_olci
+* rosa_regrid
+
+For the adrift SAR model additionally:
+* wider_tamar_regrid
+* wider_tamar_wind
+* rosa_regrid_wind
+
+The plotting suites are redundant now we have the mycoast website
 
