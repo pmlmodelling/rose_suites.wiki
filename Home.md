@@ -18,8 +18,8 @@ Run 6 hourly to download the latest forcing data from GFS (for forcing WRF) and 
 [WRF](WRF_operational_suite)
 To run the WRF atmospheric model
 
-[FVCOM](FVCOM_operational_suite)
-To run FVCOM. A different suite instance is used for each domain.
+[[FVCOM operational suite]]
+To run FVCOM. A different suite instance is used for each domain (Tamar and Rosa)
 
 [PYLAG](PYLAG_operational_suite)
 Runs pylag on the latest forecast data if a file of particle start locations are uploaded.
