@@ -23,7 +23,7 @@ If the whole set of suites has failed the order the suites have to be restarted 
 * regrid (e.g. tamar_regrid)
 * plotting / mycoast website / housekeeping
 
-This is also the dependency order so if something higher up the stack has failed those below should be stopped and restarted once the prior suites are up and running (pretty sure there will be a way round this if I dig through the settings more).
+This is also the dependency order so if something higher up the stack has failed those below should either be stopped and restarted once the prior suites are up and running, or if they are hanging on the trigger dependency then just this task can be reset (by going into the gui with gcylc suite-name, then right clicking on the task and using 'Reset state' to set it to either waiting or succeeded.
 
 There is also a separate housekeeping suite though this should be independent of all the other suites.
 
