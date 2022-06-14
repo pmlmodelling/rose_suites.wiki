@@ -6,7 +6,7 @@ To run the operational model we use the Met office Rose framework (https://www.m
 
 The operational suite is run on Phorcys by the operational user ('modop') with some of the heavy lifting done on ceto. Rose and its dependencies to be installed on the host machine and any remotes servers used, instructions for phorcys and Ceto are [[here |Installing Rose]].
 
-Notes on running the suites are [[rose_suite_run_instructions | here]]
+Notes on running the suites are [[here |Running suites]]
 
 More detailed descriptions of the individual suites:
 
