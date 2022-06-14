@@ -13,3 +13,5 @@ If things go wrong some common problems are:
 * Check the amount of disk space on ceto and sthenno as often it has just maxed this out
 * Occasionally it crashes with NaNs, I think this is probably boundary condition related and usually is solved by restarting the run using the 'COLD_START=True' option (technically not a true cold start since it generates the initial conditions from CMEMS)
 * It had a random outage recently which I think was related to the discs on ceto getting a bit old...
+* Also had problems with the filepaths either not being accessible or changing since a lot is linked via the homedir and this seems to get affected by some IT updates
+* Ditto the connection with ceto has changed at various points
