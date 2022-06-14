@@ -41,6 +41,8 @@ https://wiki.uio.no/mn/geo/geoit/index.php/Running_WRF
 
 ### write_run_namelist
 
+Updates a template of the namelist.input file (in ./file) with the correct start and end dates, and number of days to run.
+
 ### adjust_soil_levels
 This does some fiddling in the files to get the number of soil levels correct
 
@@ -49,7 +51,7 @@ Requires ncdump (on ceto load module netcdf, should probably include this in the
 This is also sometimes the first place that errors in gfs dates/run_ungrib/run_metgrid appear as it requires the met_d03* files which can fail to be created earlier but somehow don't throw errors.
 
 ### run_real
-
+More preprocessing
 
 ### run_wrf
 Runs WRF
