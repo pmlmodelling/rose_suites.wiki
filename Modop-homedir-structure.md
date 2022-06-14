@@ -9,9 +9,9 @@
 
 # On Ceto
 
-cylc-run - Where the actual suite running occurs
-Code - The software installed for the stuies (cylc, rose, and the python packages PyFVCOM, fvcom_rivers, and PyLAG)
-Data - contains the rolling GFS data archive for the WRF model; this should automatically softlink the latest available data into ./Data/GFS_rolling/forecast_data
-Models and Transfer_folders - Locations for the rose suites to stuff things for use by the suites
-Output - Rolling output from the FVCOM models for forcing the pylag models
+* cylc-run - Where the actual suite running occurs
+* Code - The software installed for the stuies (cylc, rose, and the python packages PyFVCOM, fvcom_rivers, and PyLAG)
+* Data - contains the rolling GFS data archive for the WRF model; this should automatically softlink the latest available data into ./Data/GFS_rolling/forecast_data
+* Models and Transfer_folders - Locations for the rose suites to stuff things for use by the suites
+* Output - Rolling output from the FVCOM models for forcing the pylag models
 
