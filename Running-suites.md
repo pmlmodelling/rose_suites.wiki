@@ -37,4 +37,4 @@ The actual work for a suite will be done in ~/cylc-run/[suite name]/work/[cycle 
 
 If the suite has been previously running then you may need to clean up existing data by running in the home directory:
 rose suite-clean
-If there are inter-suite dependencies then it is possible there will be open log files which aren't cleaned in this process and require manual nuking of the run directios in ~/cylc-run/[suite name]. To do this you might need to stop active processes (the intersuite triggers) using lsof +D [suite name] | awk '{print $2}' | tail -n +2 | xargs kill -9 
+If there are inter-suite dependencies then it is possible there will be open log files which aren't cleaned in this process and require manual nuking of the run directios in ~/cylc-run/[suite name]. To do this you might need to stop active processes (the intersuite triggers) using `lsof +D [suite name] | awk '{print $2}' | tail -n +2 | xargs kill -9`
