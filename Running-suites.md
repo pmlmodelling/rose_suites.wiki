@@ -26,11 +26,11 @@ The suite name is the name of the home directory
 # Running an individual suite
 
 To get a suite running navigate to the suite directory home and type:
-rose suite-run
+`rose suite-run`
 
 This will automatically open the cylc suite run gui. If you shut this and want to open it again then:
 
-gcylc [suite name]
+`gcylc [suite name]`
 
 The actual work for a suite will be done in ~/cylc-run/[suite name]/work/[cycle point]/[app name]/ or in ~/cylc-run/[suite name]/share/cycle/[cycle point]/ which is the shared data directory for each cycle of a suite.
 
