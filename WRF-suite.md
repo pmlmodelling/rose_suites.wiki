@@ -10,9 +10,6 @@ There is also a startup app <code> softlink_commmon </code> that   , and a month
 
 The <code> transfer_for_fvcom </code> app triggers the FVCOM suite on completion
 
-
-
-
 ### start_cycle
 
 This is a clock trigger. It completes once the time is past a certain allowing the suite to start running at a particular time point.
@@ -37,15 +34,15 @@ Runs the linkgrib.sh script (in ./file) passing the location of the GFS rolling 
 
 Once this is complete the FLX files are copied to the cycle share directory (ROSE_DATAC).
 
-
 ### run_metgrid
 
-
+Does some sort of pre processing. Not quite sure what but ungrib, metgrid, and real are provided with WRF. Some more notes are here
+https://wiki.uio.no/mn/geo/geoit/index.php/Running_WRF
 
 ### write_run_namelist
 
 ### adjust_soil_levels
-This
+This does some fiddling in the files to get the number of soil levels correct
 
 Requires ncdump (on ceto load module netcdf, should probably include this in the app relies on it already being loaded at the moment).
 
@@ -55,7 +52,18 @@ This is also sometimes the first place that errors in gfs dates/run_ungrib/run_m
 
 
 ### run_wrf
+Runs WRF
+
 ### run_netcdf_convert
+
+Converts output files from netcdf3 to netcdf4 
+
 ### transfer_for_fvcom
+
+Creates the fvcom useable version of the output (using wrf_to_fvcom_ceto which needs to be in the global bin folder) and then puts them in a common directory to be available for when fvcom runs
+
 ### archive_output
+Moves output from ceto to the sthenno directories
+
 ### housekeeping
+Removes the larger files from within the ~/cylc-run/wrf/share/cycle/[date] directories on ceto
