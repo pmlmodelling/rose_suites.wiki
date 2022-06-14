@@ -1,8 +1,8 @@
 ## External files required
 
-The aim is to have the rose suite as self contained as possible however there is a necessity for it
+The aim is to have the rose suite as self contained as possible however there is a necessity for it to pick up some setup files from outside.
 
-General run files (grid
+General run files (grid etc, in a common dir
 
 If in hindcast mode the path to the WRF archive directory is required, if in forecast the path to both the WRF forecast and archive (to allow the river model to update) are required.
 
