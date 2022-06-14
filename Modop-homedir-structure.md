@@ -1,11 +1,11 @@
 
-*Rose_suites - The important one! Where the rose suites reside
-*cylc-run - The cylc working directories - only to be fished into when debugging
-*Output - The raw (unstructured grid) output from the models
-*Portal - The thredds server
-*Plots - Now redundant, was where rose_plotting put stuff but now the only plotting suite is the mycoast website
-*Transfer_folders - Used by some suites to give a known location for transferring between ceto and phorcys
-*Models - The models run by rose (e.g. the river models, fvcom setups, pylag setups)
+* Rose_suites - The important one! Where the rose suites reside
+* cylc-run - The cylc working directories - only to be fished into when debugging
+* Output - The raw (unstructured grid) output from the models
+* Portal - The thredds server
+* Plots - Now redundant, was where rose_plotting put stuff but now the only plotting suite is the mycoast website
+* Transfer_folders - Used by some suites to give a known location for transferring between ceto and phorcys
+* Models - The models run by rose (e.g. the river models, fvcom setups, pylag setups)
 
 # On Ceto
 
