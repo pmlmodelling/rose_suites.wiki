@@ -36,5 +36,5 @@ Produces the plots to update the operational model website (https://plymouthmari
 
 I'm compiling a [[Operational model dependencies]]  that we may want to add fallbacks for
 
-And there is a brief guide to [[Restarting the system]] when it inevitably falls over
+And there is a brief guide to [[Restarting the system]] when it inevitably falls over and some of the [[Common problems]], as well as a shopping list of [[Possible improvements]].
 
