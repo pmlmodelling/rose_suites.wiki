@@ -63,7 +63,7 @@ Since there are some redundant suites in modop/Rose_suites this is the list of s
 * wider_tamar_regrid
 
 For the adrift SAR model additionally:
-* 
+* tamar_regrid_wind
 * wider_tamar_wind
 * rosa_regrid_wind
 
