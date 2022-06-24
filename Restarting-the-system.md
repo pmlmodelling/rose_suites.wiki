@@ -37,6 +37,7 @@ The general steps for restarting a suite called `suite-name` is:
 * For WRF only clean suite directories using `rose suite-clean`, if there is a dependency on another suite it is possible there are still there are orphaned log tasks running which will stop it being cleaned up properly, one way of getting rid of these is to go to ~/cylc-run/ and use `lsof +D suite-name | awk '{print $2}' | tail -n +2 | xargs kill -9` ***(This whole step is no longer necessary for the fvcom suites, but still needs to be done for WRF for reasons I haven't got to the bottom of yet)***
 * Change the `INITIAL_START_DATE` in `rose-suite.conf`, to the relevant start date, usually the day after it last ran successfully. The time with the date must be midnight (i.e. 00:00:00) for all suites otherwise the inter suite triggers won't work.
 * Restart the suite using `rose suite-run`. If you get an error 'Device or resource busy' then you need to run the lsof command as described two steps ago.
+* Any suites downstream of the suite you've just restarted (e.g. the regrid and plotting suites if you've restarted an fvcom model suite) will need their trigger tasks reset. To do this go into the gui (gcylc suite-name), right click on the trigger task, and click 'Reset State' -> 'waiting'
 
 ## Individual suite notes and common problems:
 **download**
