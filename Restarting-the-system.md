@@ -61,6 +61,7 @@ Since there are some redundant suites in modop/Rose_suites this is the list of s
 * pylag_olci
 * rosa_regrid
 * wider_tamar_regrid
+* housekeeping (currently broken)
 
 For the adrift SAR model additionally:
 * tamar_regrid_wind
