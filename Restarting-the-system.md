@@ -1,6 +1,7 @@
 Instructions for propping back up the operational system when it (inevitably) falls over.
 
-
+*** Update 11/2022 ***
+Need to login into phorcys as a normal user and then sudo as modop 
 
 
 
