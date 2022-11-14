@@ -12,6 +12,15 @@ For the river mode when using the <code> NEURAL_NET </code> option   . When usin
 
 When using the <code> COLD_START </code> and  <code> CMEMS </code> then a warm start file interpolated from CMEMS data will be used for the first run. This requires a dummy restart file with one timestep (though the time value can be anything) for the structure to be used. The path to the file is defined in rose-suite.conf with the   variable.
 
+It only applies to the first day of forecast after which it runs from hot start from the previous FVCOM run.
+
+If its fallen over and you want to keep running from yesterdays forecast then it depends if you have had to clear the ~/cylc-run
+directories as part of the solution or not (e.g. by doing rose suite- clean).
+
+If you have <code> COLD_START=False </code> and <code> ARCHIVE_RESTART=False </code> then it will 
+attempt to retrieve the restart from the previous day from the relevant folder in '~/cylc-run/fvcom_xxx/share/cycle/DDDD/' on ceto. It will fail if that has been deleted.
+
+If you have <code> COLD_START=False  </code> and <code> ARCHIVE_RESTART=True  </code> then it will attempt to retrieve an already made restart file for the previous day from the location defined by  <code> RESTART_ARCHIVE_DIR  </code>. At the moment this should be setup to automatically dump the ongoing restart files in the correct restart folder so should always be able to restart in this way if the model has run to completion (but not e.g. if the model failed to transfer output because destination disk is full).
 
 
 ## Dependencies on other suites
