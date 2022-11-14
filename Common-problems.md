@@ -1,5 +1,7 @@
 If things go wrong some common problems are:
 
+Sthenno filling up. Usually this causes the archive jobs to fail but we've also managed to hit the river update which caused a corrupt river model to be left on disk.
+
 # Download
 
 * It is nearly always the GFS download (for the WRF model) which goes wrong; either because its hanging on a particular file or its had too many rejections so has skipped downloading for several days in row which leaves a gap it can't fill. Both these need the download suite restarting for a date starting a few days prior. The easiest way to see whether this is the issue is to look at the rolling data on ceto '/gpfs1/users/modellers/modop/Data/GFS_rolling'.
