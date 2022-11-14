@@ -10,5 +10,5 @@
 * Ditto for WRF
 
 * Setup Rose bunch to give an overview/control of all the suites
-
+* Check there is enough space on Sthenno and warn the op mod manager if space is starting to get low
 
