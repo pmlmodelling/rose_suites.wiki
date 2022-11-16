@@ -71,3 +71,25 @@ For the adrift SAR model additionally:
 
 The plotting suites are redundant now we have the mycoast website
 
+## Restart types
+ 'Cold start' means from a cmems interpolated restart file. It only applies to the first
+day of forecast after which it runs from hot start from the previous
+FVCOM run.
+
+If its fallen over and you want to keep running from yesterdays
+forecast then it depends if you have had to nuke the ~/cylc-run
+directories as part of the solution or not (e.g. by doing rose suite-
+clean).
+
+If you have COLD_START=False and ARCHIVE_RESTART=False then it will
+attempt to retrieve the restart from the previous day from the relevant
+folder in ~/cylc-run/fvcom_xxx/share/cycle/DDDD/ on ceto and fall over
+if thats been deleted.
+
+If you have COLD_START=False and ARCHIVE_RESTART=True then it will
+attempt to retrieve an already made restart file for the previous day
+from the location defined by RESTART_ARCHIVE_DIR. At the moment this
+should be setup to automatically dump the ongoing restart files in the
+correct restart folder so should always be able to restart in this way
+if the model has run to completion (but not e.g. if the model failed to
+transfer output because sthenno is full).
