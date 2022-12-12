@@ -4,11 +4,9 @@ The aim is to have the rose suite as self contained as possible however there is
 
 General run files (grid etc), in a common dir
 
-If in hindcast mode the path to the WRF archive directory is required, if in forecast the path to both the WRF forecast and archive (to allow the river model to update) are required.
-
+If in hindcast mode, the path to the WRF archive directory is required; if in forecast, the path to both the WRF forecast and archive (to allow the river model to update) are required.
 
 For the river mode when using the <code> NEURAL_NET </code> option   . When using  <code> CLIMATOLOGY </code>
-
 
 When using the <code> COLD_START </code> and  <code> CMEMS </code> then a warm start file interpolated from CMEMS data will be used for the first run. This requires a dummy restart file with one timestep (though the time value can be anything) for the structure to be used. The path to the file is defined in rose-suite.conf with the <code> DONOR_RESTART_FILE_PATH </code> variable.
 
